@@ -1,0 +1,4 @@
+interface:
+  display_name: "电力电子论文语言与排版"
+  short_description: "润色中英文论文，统一专业搭配、图表标注、公式格式和双栏版面"
+  default_prompt: "请用 $power-electronics-paper-style 只改这份论文的中英文表达、格式和排版，保留原有技术含义。"
